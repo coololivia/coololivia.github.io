@@ -1,0 +1,1 @@
+import{t as e}from"./copyright-year.BtWVzMWe.js";e();

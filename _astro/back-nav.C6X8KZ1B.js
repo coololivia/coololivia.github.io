@@ -1,0 +1,1 @@
+function e(e=`[data-back-nav]`){document.querySelectorAll(e).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.fallbackHref??`/`,n=!1;if(document.referrer)try{n=new URL(document.referrer).origin===window.location.origin}catch{n=!1}n?window.history.back():window.location.href=t})})}export{e as t};

@@ -1,0 +1,1 @@
+function e(){let e=new Date().getFullYear();document.querySelectorAll(`[data-copyright-year]`).forEach(t=>{let n=Number(t.textContent);t.textContent=String(Math.max(n,e))})}export{e as t};
